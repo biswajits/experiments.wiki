@@ -1,0 +1,1 @@
+Spring Web service WSDL --> http://localhost:8080/SpringWS/endpoints/AccountDetailsService.wsdl
